@@ -35,3 +35,6 @@ html{scroll-behavior:smooth}body{color:#526477;background:#fff}::selection{backg
 @media(max-width:991px){.container{width:calc(100% - 36px)}.header-wrapper{min-height:72px}.logo img{width:170px}.nav-menu{gap:18px}.hero-wrapper{gap:34px}}
 @media(max-width:767px){.container{width:calc(100% - 30px)}.top-bar-content{padding:8px 0;gap:8px;flex-wrap:wrap}.top-info{gap:8px;flex-wrap:wrap}.top-contact{gap:12px}.logo img{width:158px;max-height:52px}.header-wrapper{min-height:68px}.hero,.about-hero,.services-hero,.booking-hero{padding-top:46px;padding-bottom:46px}.hero-wrapper{gap:28px}.trust-section,.home-services,.about-who,.about-services,.services-list,.booking-section{padding-top:58px;padding-bottom:58px}.booking-form-box{padding:22px}.blog-main .blogs{padding:48px 0 60px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+.footer-brand{display:inline-flex;align-items:center;margin-bottom:18px}.footer-brand img{display:block;width:205px;height:auto;max-height:58px;object-fit:contain}.footer .footer-text{max-width:340px;line-height:1.8}
+@media(max-width:767px){.footer-brand img{width:180px}}
