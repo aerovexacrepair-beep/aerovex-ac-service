@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" role="img" aria-labelledby="title desc">
+<title id="title">AEROVEX AC SERVICE</title><desc id="desc">Aerovex air conditioning service wordmark in navy and electric blue.</desc>
+<defs><linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#168ee8"/><stop offset="1" stop-color="#0754b8"/></linearGradient></defs>
+<g transform="translate(4 16)">
+<path d="M14 88 C42 65 65 65 99 81 C119 90 136 91 157 82" fill="none" stroke="url(#blue)" stroke-width="8" stroke-linecap="round"/>
+<path d="M5 108 C37 87 63 87 96 102 C119 113 137 113 160 102" fill="none" stroke="#168ee8" stroke-width="6" stroke-linecap="round"/>
+</g>
+<text x="178" y="94" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="800" letter-spacing="1.5" fill="#0b1e36">AERO<tspan fill="url(#blue)">VEX</tspan></text>
+<path d="M180 112 H575" stroke="#d7e8f7" stroke-width="2"/>
+<text x="380" y="139" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" letter-spacing="8" fill="#123b56">AC SERVICE</text>
+</svg>
