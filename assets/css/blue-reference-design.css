@@ -47,3 +47,48 @@ html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-
  .hero-buttons .hero-btn{font-size:11px!important;padding:12px 6px!important}
  .hero-visual{height:225px!important}
 }
+
+/* Hero spacing and full-bleed image fit correction */
+.hero{padding-bottom:0!important}
+.hero-content{padding-bottom:0!important}
+.hero h1{margin-bottom:10px!important}
+.hero-content>p{line-height:1.55!important}
+.hero-buttons{margin:18px 0 8px!important}
+.hero-visual{
+ width:100vw!important;max-width:none!important;
+ height:clamp(300px,42vw,500px)!important;
+ margin:8px calc(50% - 50vw) 0!important;
+ padding:0!important;overflow:hidden!important;
+ background:transparent!important;border:0!important;border-radius:0!important;
+ box-shadow:none!important;
+}
+.hero-image{inset:0!important;width:100%!important;height:100%!important;overflow:hidden!important;background:transparent!important}
+.hero-image img{
+ width:100%!important;height:100%!important;display:block!important;
+ object-fit:cover!important;object-position:center 58%!important;
+ border:0!important;border-radius:0!important;box-shadow:none!important;
+ mask-image:linear-gradient(to bottom,transparent 0%,#000 7%,#000 78%,transparent 100%),linear-gradient(to right,transparent 0%,#000 5%,#000 95%,transparent 100%)!important;
+ mask-composite:intersect!important;
+ -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 7%,#000 78%,transparent 100%),linear-gradient(to right,transparent 0%,#000 5%,#000 95%,transparent 100%)!important;
+ -webkit-mask-composite:source-in!important;
+}
+.hero-visual .hero-stat,.hero-visual .hero-image-glow{display:none!important}
+@media(min-width:821px){
+ .hero-visual{height:clamp(360px,40vw,520px)!important;margin-top:4px!important}
+}
+@media(max-width:820px){
+ .hero{padding-top:38px!important}
+ .hero h1{margin-top:12px!important;margin-bottom:8px!important}
+ .hero-content>p{max-width:540px!important;font-size:13px!important;line-height:1.45!important}
+ .hero-buttons{margin:14px auto 6px!important;gap:8px!important}
+ .hero-visual{
+  height:clamp(230px,63vw,330px)!important;
+  margin:0 calc(50% - 50vw) 0!important;
+ }
+ .hero-image img{object-position:center 56%!important}
+}
+@media(max-width:420px){
+ .hero{padding-top:30px!important}
+ .hero h1{font-size:35px!important}
+ .hero-visual{height:235px!important}
+}
