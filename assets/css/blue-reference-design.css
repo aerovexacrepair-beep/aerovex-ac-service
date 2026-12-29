@@ -317,3 +317,10 @@ p,li,label,.hero-content>p,.about-hero p,.services-hero p,.booking-hero p{
 .hero-btn-secondary:before{content:"☎";font-family:Arial,sans-serif;font-size:15px;line-height:1;color:currentColor}
 .header-book i{display:none!important}
 .header-book:after{content:"→";font-family:Arial,sans-serif;font-size:15px;margin-left:5px}
+
+/* Robust text/CSS icon fallbacks so controls never show missing-glyph squares */
+.header-phone i,.menu-btn i,.floating-call i,.floating-whatsapp i{display:none!important}
+.header-phone:before{content:"☎";font-family:Arial,sans-serif;margin-right:6px;color:#174bd6}
+.menu-btn:before{content:"☰";font-family:Arial,sans-serif;font-size:22px;line-height:1;color:#174bd6}
+.floating-call:before{content:"☎";font-family:Arial,sans-serif;font-size:22px;color:#fff}
+.floating-whatsapp:before{content:"WA";font-family:Arial,sans-serif;font-size:15px;font-weight:800;letter-spacing:-1px;color:#fff}
