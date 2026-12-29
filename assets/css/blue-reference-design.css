@@ -275,3 +275,15 @@ p,li,label,.hero-content>p,.about-hero p,.services-hero p,.booking-hero p{
  .trust-content p{font-size:10px!important}
 }
 @media(prefers-reduced-motion:reduce){.trust-card{transition:none!important}}
+
+/* Remove decorative short eyebrow/section labels across the entire site */
+.section-tag,
+.about-section-tag,
+.about-hero-tag,
+.services-hero-tag,
+.booking-hero-tag,
+.hero-badge,
+.blog-section-tag,
+.article-section-tag{
+ display:none!important;
+}
