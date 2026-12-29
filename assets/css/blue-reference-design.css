@@ -1,3 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Site-wide font family matched to the supplied reference */
+html,body,body *,button,input,select,textarea{font-family:'Poppins',Arial,sans-serif!important}
 /* AEROVEX — blue editorial HVAC design inspired by supplied reference */
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
 :root{--sky:#9bc9ee;--sky2:#d8efff;--blue:#174bd6;--blue2:#0d3da9;--ink:#102a52;--muted:#5e718a;--pale:#f2f8fd;--line:#dce9f4;--white:#fff;--shadow:0 14px 38px rgba(18,65,132,.11);--shadow-hover:0 22px 46px rgba(18,65,132,.17)}
