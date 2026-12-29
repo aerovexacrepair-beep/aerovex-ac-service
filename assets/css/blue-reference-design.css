@@ -198,3 +198,10 @@ p,li,label,.hero-content>p,.about-hero p,.services-hero p,.booking-hero p{
 @keyframes acBrandScrollRight{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 @media(max-width:700px){.home-ac-brands{padding:52px 0 44px}.home-ac-brands .brand-logo-card{width:145px;height:82px;flex-basis:145px}.home-ac-brands .brand-logo-card img{width:96px;height:46px}.home-ac-brands .brand-marquee-group{gap:11px}.home-ac-brands .brand-marquee-left .brand-marquee-track{animation-duration:68s}.home-ac-brands .brand-marquee-right .brand-marquee-track{animation-duration:68s}}
 @media(prefers-reduced-motion:reduce){.home-ac-brands .brand-marquee-track{animation:none!important;transform:none!important}}
+
+/* Brand name labels and requested opposite slider direction */
+.home-ac-brands .brand-logo-card{gap:6px!important;padding:8px 6px!important}
+.home-ac-brands .brand-logo-card .brand-name{display:block!important;font-family:'Manrope',Arial,sans-serif!important;font-size:11px!important;font-weight:800!important;line-height:1.2!important;color:#17385f!important;text-align:center!important;white-space:normal!important;max-width:100%!important}
+.home-ac-brands .brand-marquee-left .brand-marquee-track{animation:acBrandScrollRight 82s linear infinite!important}
+.home-ac-brands .brand-marquee-right .brand-marquee-track{animation:acBrandScrollLeft 82s linear infinite!important}
+@media(max-width:700px){.home-ac-brands .brand-logo-card .brand-name{font-size:10px!important}.home-ac-brands .brand-logo-card{height:88px!important}}
