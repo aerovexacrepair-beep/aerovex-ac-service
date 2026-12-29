@@ -182,3 +182,19 @@ p,li,label,.hero-content>p,.about-hero p,.services-hero p,.booking-hero p{
 @keyframes acBrandScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(max-width:700px){.ac-brands-section{padding:56px 0 50px}.brand-logo-card{width:128px;height:84px;flex-basis:128px;border-radius:11px}.brand-logo-card img{width:32px;height:32px}.brand-logo-card span{font-size:11px}.brand-marquee-group{gap:11px}.brand-marquee-track{animation-duration:72s}.ac-brands-section .section-heading p{font-size:12px;padding:0 10px}}
 @media(prefers-reduced-motion:reduce){.brand-marquee-track{animation:none!important;transform:none!important}.brand-marquee{overflow-x:auto;mask-image:none;-webkit-mask-image:none}}
+
+/* Home page: dual-row AC brand logo marquee */
+.home-ac-brands{padding:68px 0 60px;background:linear-gradient(180deg,#f4f8ff 0%,#eaf4ff 100%)}
+.home-ac-brands .section-heading{margin-bottom:24px}
+.home-ac-brands .brand-marquee{padding:8px 0 10px;mask-image:linear-gradient(to right,transparent 0,#000 4%,#000 96%,transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0,#000 4%,#000 96%,transparent 100%)}
+.home-ac-brands .brand-marquee-group{gap:16px;padding:0 8px}
+.home-ac-brands .brand-logo-card{width:180px;height:100px;flex:0 0 180px;gap:0;border-radius:14px}
+.home-ac-brands .brand-logo-card img{width:118px;height:56px;object-fit:contain;border-radius:0}
+.home-ac-brands .brand-logo-card:hover{transform:translateY(-3px)}
+.home-ac-brands .brand-marquee-left .brand-marquee-track{animation:acBrandScrollLeft 82s linear infinite}
+.home-ac-brands .brand-marquee-right .brand-marquee-track{animation:acBrandScrollRight 82s linear infinite}
+.home-ac-brands .brand-marquee:hover .brand-marquee-track{animation-play-state:paused}
+@keyframes acBrandScrollLeft{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes acBrandScrollRight{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media(max-width:700px){.home-ac-brands{padding:52px 0 44px}.home-ac-brands .brand-logo-card{width:145px;height:82px;flex-basis:145px}.home-ac-brands .brand-logo-card img{width:96px;height:46px}.home-ac-brands .brand-marquee-group{gap:11px}.home-ac-brands .brand-marquee-left .brand-marquee-track{animation-duration:68s}.home-ac-brands .brand-marquee-right .brand-marquee-track{animation-duration:68s}}
+@media(prefers-reduced-motion:reduce){.home-ac-brands .brand-marquee-track{animation:none!important;transform:none!important}}
