@@ -163,3 +163,22 @@ p,li,label,.hero-content>p,.about-hero p,.services-hero p,.booking-hero p{
 @media(prefers-contrast:more){
  p,li,.service-card p,.service-image-card .service-content p{color:#263d59!important}
 }
+
+/* 50+ AC brand logo marquee — Services page */
+.ac-brands-section{padding:78px 0 72px;background:linear-gradient(180deg,#f3f8ff 0%,#eaf4ff 100%);overflow:hidden}
+.ac-brands-section .section-heading{max-width:760px;margin:0 auto 34px;text-align:center}
+.ac-brands-section .section-heading h2{font-family:'Sora','Manrope',sans-serif;font-size:clamp(30px,3.5vw,42px);font-weight:800;color:#102b55;margin:12px 0}
+.ac-brands-section .section-heading h2 span{color:#1456c5}
+.ac-brands-section .section-heading p{max-width:660px;margin:0 auto;color:#526983;font-size:14px;line-height:1.75}
+.brand-marquee{width:100%;overflow:hidden;position:relative;padding:10px 0 18px;mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%);-webkit-mask-image:linear-gradient(to right,transparent 0,#000 5%,#000 95%,transparent 100%)}
+.brand-marquee-track{display:flex;width:max-content;animation:acBrandScroll 95s linear infinite;will-change:transform}
+.brand-marquee:hover .brand-marquee-track{animation-play-state:paused}
+.brand-marquee-group{display:flex;align-items:center;gap:16px;padding:0 8px}
+.brand-logo-card{width:154px;height:92px;flex:0 0 154px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;background:#fff;border:1px solid #dce9f6;border-radius:13px;box-shadow:0 5px 18px rgba(16,57,105,.055);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.brand-logo-card:hover{transform:translateY(-5px);border-color:#9fc5ee;box-shadow:0 13px 26px rgba(16,57,105,.12)}
+.brand-logo-card img{width:38px;height:38px;object-fit:contain;border-radius:7px}
+.brand-logo-card span{font-family:'Manrope',sans-serif;font-size:12px;font-weight:800;line-height:1.2;color:#17385f;text-align:center;padding:0 8px}
+.brand-disclaimer{max-width:900px;margin:12px auto 0;padding:0 22px;text-align:center;color:#6b7f96;font-size:10px;line-height:1.6}
+@keyframes acBrandScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:700px){.ac-brands-section{padding:56px 0 50px}.brand-logo-card{width:128px;height:84px;flex-basis:128px;border-radius:11px}.brand-logo-card img{width:32px;height:32px}.brand-logo-card span{font-size:11px}.brand-marquee-group{gap:11px}.brand-marquee-track{animation-duration:72s}.ac-brands-section .section-heading p{font-size:12px;padding:0 10px}}
+@media(prefers-reduced-motion:reduce){.brand-marquee-track{animation:none!important;transform:none!important}.brand-marquee{overflow-x:auto;mask-image:none;-webkit-mask-image:none}}
