@@ -287,3 +287,40 @@ p,li,label,.hero-content>p,.about-hero p,.services-hero p,.booking-hero p{
 .article-section-tag{
  display:none!important;
 }
+
+/* Mobile hero: remove inherited minimum-height that creates the large empty gap */
+@media(max-width:820px){
+ .hero-wrapper{min-height:0!important;height:auto!important;display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:0!important;align-content:start!important}
+ .hero-content{min-height:0!important;height:auto!important;padding-bottom:0!important;margin-bottom:0!important}
+ .hero-content>p{margin-bottom:0!important}
+ .hero-buttons{margin:14px auto 0!important}
+ .hero-visual{margin:4px calc(50% - 50vw) 0!important;height:clamp(220px,56vw,320px)!important}
+ .hero-bg-circle{display:none!important}
+ .hero{background:linear-gradient(180deg,#9bc9ee 0%,#78b9ee 55%,#9bc9ee 100%)!important}
+}
+@media(max-width:520px){
+ .hero-wrapper{min-height:0!important}
+ .hero-content{min-height:0!important}
+ .hero-visual{height:clamp(205px,54vw,280px)!important;margin-top:0!important}
+}
+/* Keep floating call and WhatsApp controls fully inside mobile viewport */
+.floating-call,.floating-whatsapp{box-sizing:border-box!important;right:max(14px,env(safe-area-inset-right))!important;width:52px!important;height:52px!important}
+@media(max-width:600px){
+ .floating-call{right:max(14px,env(safe-area-inset-right))!important;bottom:82px!important;width:50px!important;height:50px!important}
+ .floating-whatsapp{right:max(14px,env(safe-area-inset-right))!important;bottom:18px!important;width:50px!important;height:50px!important}
+}
+/* Avoid missing icon-font glyphs in the two hero actions */
+.hero-btn-primary i{display:none!important}
+.hero-btn-primary:after{content:"→";font-family:Arial,sans-serif;font-size:17px;font-weight:700;line-height:1}
+.hero-btn-secondary i{font-size:0!important}
+.hero-btn-secondary i:before{content:"";font-size:0!important}
+.hero-btn-secondary:before{content:"☎";font-family:Arial,sans-serif;font-size:15px;line-height:1;color:currentColor}
+.header-book i{display:none!important}
+.header-book:after{content:"→";font-family:Arial,sans-serif;font-size:15px;margin-left:5px}
+
+/* Robust text/CSS icon fallbacks so controls never show missing-glyph squares */
+.header-phone i,.menu-btn i,.floating-call i,.floating-whatsapp i{display:none!important}
+.header-phone:before{content:"☎";font-family:Arial,sans-serif;margin-right:6px;color:#174bd6}
+.menu-btn:before{content:"☰";font-family:Arial,sans-serif;font-size:22px;line-height:1;color:#174bd6}
+.floating-call:before{content:"☎";font-family:Arial,sans-serif;font-size:22px;color:#fff}
+.floating-whatsapp:before{content:"WA";font-family:Arial,sans-serif;font-size:15px;font-weight:800;letter-spacing:-1px;color:#fff}
