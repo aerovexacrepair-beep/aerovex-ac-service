@@ -1077,57 +1077,58 @@
 
                     <!-- LEFT VISUAL -->
 
-                    <div class="areas-map">
-
-                        <div class="map-grid"></div>
-
-                        <div class="map-circle circle-one"></div>
-
-                        <div class="map-circle circle-two"></div>
-
-                        <div class="map-circle circle-three"></div>
-
-
-                        <!-- Center Location -->
-
-                        <div class="map-center">
-
-                            <div class="map-pin">
-
-                                <i class="fa-solid fa-location-dot"></i>
-
-                            </div>
-
-                            <strong>
-                                Hyderabad
-                            </strong>
-
-                            <span>
-                                AEROVEX Service Area
-                            </span>
-
-                        </div>
-
-
-                        <!-- Floating Pins -->
-
-                        <div class="location-pin pin-one">
-                            <i class="fa-solid fa-location-dot"></i>
-                        </div>
-
-                        <div class="location-pin pin-two">
-                            <i class="fa-solid fa-location-dot"></i>
-                        </div>
-
-                        <div class="location-pin pin-three">
-                            <i class="fa-solid fa-location-dot"></i>
-                        </div>
-
-                        <div class="location-pin pin-four">
-                            <i class="fa-solid fa-location-dot"></i>
-                        </div>
-
-                    </div>
+                    <div class="areas-map hyderabad-3d-map" role="img" aria-label="Illustrated three-dimensional Hyderabad service area map highlighting Kukatpally, Miyapur, Bachupally, Kondapur, Gachibowli, Madhapur, Hitech City, Manikonda, Attapur, Mehdipatnam, Financial District, Jubilee Hills, Banjara Hills, Nanakramguda and Sun City">
+  <div class="map-3d-kicker">AEROVEX COVERAGE MAP</div>
+  <svg class="hyderabad-map-art" viewBox="0 0 620 500" aria-hidden="true">
+    <defs>
+      <linearGradient id="mapTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset=".55" stop-color="#a8d9fb"/><stop offset="1" stop-color="#6bb7ee"/></linearGradient>
+      <linearGradient id="mapSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1767b8"/><stop offset="1" stop-color="#0a3979"/></linearGradient>
+      <linearGradient id="mapRoad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d7ecfa"/></linearGradient>
+      <filter id="mapShadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
+    </defs>
+    <ellipse cx="315" cy="414" rx="245" ry="42" fill="#174b83" opacity=".22" filter="url(#mapShadow)"/>
+    <path d="M70 156 L355 54 L558 166 L270 284 Z" fill="#0a3979" opacity=".9" transform="translate(0 24)"/>
+    <path d="M70 156 L355 54 L558 166 L270 284 Z" fill="url(#mapSide)" stroke="#0c4d91" stroke-width="2" transform="translate(0 12)"/>
+    <path d="M70 156 L355 54 L558 166 L270 284 Z" fill="url(#mapTop)" stroke="#e7f7ff" stroke-width="3"/>
+    <g opacity=".48" fill="none" stroke="#fff" stroke-width="2">
+      <path d="M105 154L383 255M151 126L430 227M198 110L477 211M250 88L525 189"/>
+      <path d="M139 132L339 246M205 108L405 222M272 83L472 197M337 62L537 176"/>
+    </g>
+    <g fill="none" stroke="url(#mapRoad)" stroke-width="8" stroke-linecap="round" opacity=".95">
+      <path d="M103 166L353 78L521 166"/>
+      <path d="M153 202L398 112L486 162"/>
+      <path d="M194 118L280 221L446 161"/>
+      <path d="M265 91L350 193L490 145"/>
+      <path d="M126 172L278 232L444 170"/>
+    </g>
+    <g fill="none" stroke="#3c8acb" stroke-width="2" stroke-dasharray="5 7" opacity=".8">
+      <path d="M101 145L350 60L542 166L270 274Z"/>
+      <path d="M180 155L355 93L480 164L277 245Z"/>
+    </g>
+    <g fill="#0b5fba" stroke="#fff" stroke-width="3">
+      <circle cx="117" cy="154" r="7"/><circle cx="164" cy="132" r="7"/><circle cx="205" cy="120" r="7"/>
+      <circle cx="250" cy="105" r="7"/><circle cx="290" cy="96" r="7"/><circle cx="330" cy="111" r="7"/>
+      <circle cx="375" cy="127" r="7"/><circle cx="417" cy="143" r="7"/><circle cx="458" cy="162" r="7"/>
+      <circle cx="290" cy="151" r="7"/><circle cx="340" cy="169" r="7"/><circle cx="387" cy="185" r="7"/>
+      <circle cx="242" cy="176" r="7"/><circle cx="198" cy="190" r="7"/><circle cx="315" cy="208" r="7"/>
+    </g>
+    <g fill="#123e6c" font-family="Arial,sans-serif" font-size="12" font-weight="700">
+      <text x="80" y="135">Miyapur</text><text x="140" y="105">Kukatpally</text><text x="185" y="91">Bachupally</text>
+      <text x="250" y="75">Kondapur</text><text x="300" y="65">HITEC City</text><text x="350" y="91">Madhapur</text>
+      <text x="397" y="112">Jubilee Hills</text><text x="455" y="144">Banjara Hills</text>
+      <text x="252" y="143">Gachibowli</text><text x="326" y="151">Financial District</text>
+      <text x="365" y="211">Nanakramguda</text><text x="288" y="235">Manikonda</text>
+      <text x="178" y="215">Attapur</text><text x="100" y="184">Mehdipatnam</text><text x="300" y="190">Sun City</text>
+    </g>
+    <g transform="translate(302 260)">
+      <path d="M0 0C-18-25-27-35-27-51a27 27 0 1 1 54 0C27-35 18-25 0 0Z" fill="#0757b7" stroke="#fff" stroke-width="3"/>
+      <circle cy="-51" r="9" fill="#fff"/>
+    </g>
+    <text x="302" y="292" text-anchor="middle" fill="#0b3970" font-family="Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="3">HYDERABAD</text>
+    <text x="302" y="315" text-anchor="middle" fill="#315e86" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">15 SERVICE LOCATIONS</text>
+  </svg>
+  <div class="map-3d-caption"><span class="map-live-dot"></span> Serving homes & businesses across Hyderabad</div>
+</div>
 
 
                     <!-- RIGHT CONTENT -->
