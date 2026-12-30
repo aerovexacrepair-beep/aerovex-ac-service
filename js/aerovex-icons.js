@@ -3,6 +3,7 @@ const icons={
  "fa-location-dot":'<path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',
  "fa-house":'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/>',
  "fa-phone":'<path d="M7 3H4a1 1 0 0 0-1 1c0 9 7 16 16 16a1 1 0 0 0 1-1v-3l-5-2-2 2a13 13 0 0 1-5-5l2-2Z"/>',
+ "fa-arrow-down":'<path d="M12 4v16m-6-6 6 6 6-6"/>',
  "fa-arrow-right":'<path d="M4 12h15m-6-6 6 6-6 6"/>',
  "fa-chevron-right":'<path d="m9 18 6-6-6-6"/>',
  "fa-circle-check":'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
