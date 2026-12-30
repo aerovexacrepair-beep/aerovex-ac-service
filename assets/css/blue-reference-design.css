@@ -432,3 +432,13 @@ p,li,label,.hero-content>p,.about-hero p,.services-hero p,.booking-hero p{
 @media(max-width:760px){.why-aerovex.why-motion{padding:60px 0!important}.why-motion-grid{grid-template-columns:1fr;gap:36px}.why-motion-visual{min-height:420px;max-width:520px;width:100%;margin:auto}.why-motion-content h2{font-size:38px}.why-motion-intro{font-size:13px}.why-motion-benefits{gap:10px}.why-motion-benefit{min-height:95px}}
 @media(max-width:430px){.why-motion-visual{min-height:370px;padding:23px 12px 18px;border-radius:19px}.why-ac-unit{height:145px;margin-top:34px}.why-motion-orbit.orbit-one{width:290px;height:290px}.why-motion-orbit.orbit-two{width:350px;height:350px}.why-airflow{top:55%;left:19%;right:19%;height:90px}.why-motion-stats{margin-top:112px;padding:14px 5px}.why-motion-stats strong{font-size:19px}.why-motion-stats span{font-size:9px}.why-motion-content h2{font-size:33px}.why-motion-benefits{grid-template-columns:1fr}.why-motion-benefit{min-height:unset;padding:14px}.why-motion-cta{margin-top:20px}}
 @media(prefers-reduced-motion:reduce){.why-motion-orbit,.why-live-dot,.why-ac-unit,.why-ac-flap,.why-airflow span{animation:none!important}.why-motion-benefit,.why-motion-cta{transition:none!important}}
+
+/* Local inline SVG icon system: avoids missing Font Awesome webfont glyphs */
+.aero-inline-icon{display:inline-block;width:1em;height:1em;flex:0 0 auto;vertical-align:-.14em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.section-tag .aero-inline-icon,.areas-content-top>span .aero-inline-icon,.area-pill .aero-inline-icon{width:1em;height:1em}
+.header-phone .aero-inline-icon,.header-book .aero-inline-icon,.hero-buttons .aero-inline-icon,.why-motion-cta .aero-inline-icon{width:1.1em;height:1.1em}
+.why-icon .aero-inline-icon,.why-main-icon .aero-inline-icon,.hero-badge-icon .aero-inline-icon{width:1.25em;height:1.25em}
+.footer-social .aero-inline-icon{width:16px;height:16px}
+.areas-map.hyderabad-3d-map{background:radial-gradient(ellipse at 52% 45%,rgba(44,139,213,.28),transparent 66%),linear-gradient(155deg,#0b4e91,#092e60)!important}
+.hyderabad-map-art{width:min(100%,590px)!important;max-height:435px!important;overflow:visible!important}
+@media(max-width:520px){.hyderabad-map-art{width:106%!important;max-height:290px!important}}
