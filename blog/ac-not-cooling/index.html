@@ -20,4 +20,20 @@
 <p>Regular AC maintenance can help maintain cooling performance and identify problems before they become major repairs.</p>
 <p>If your AC is not cooling properly, getting the problem diagnosed early can help avoid unnecessary repair costs.</p>
 </article><a href="/blog/" class="back-link" data-astro-cid-jo55ryrt>← Back to AC Service & Repair Blog</a></div></main><section class="cta"><div id="cta"></div></section><div id="footer"></div><script>Promise.all([fetch('/components/cta.html').then(r=>r.text()),fetch('/components/footer.html').then(r=>r.text())]).then(([cta,footer])=>{document.getElementById('cta').innerHTML=cta;document.getElementById('footer').innerHTML=footer;}).catch(console.error);</script><script src="/js/aerovex-icons.js" defer></script>
+<script>
+(()=> {
+ const path=window.location.pathname.replace(/\\/+$/, "") || "/index.html";
+ document.querySelectorAll(".nav-menu a").forEach(link=>{
+  const target=new URL(link.getAttribute("href"),window.location.origin).pathname.replace(/\\/+$/, "") || "/index.html";
+  const active=path.startsWith("/blog/") ? target==="/blog" || target==="/blog/index.html" : target===path;
+  link.classList.toggle("active",active);
+  if(active) link.setAttribute("aria-current","page"); else link.removeAttribute("aria-current");
+ });
+ const button=document.querySelector(".menu-btn"),nav=document.querySelector(".navbar");
+ if(button&&nav&&!button.dataset.aeroMenuBound){
+  button.dataset.aeroMenuBound="true";
+  button.addEventListener("click",()=>{const open=nav.classList.toggle("active");button.classList.toggle("active",open);button.setAttribute("aria-expanded",String(open));});
+ }
+})();
+</script>
 </body></html>
