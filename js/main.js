@@ -173,9 +173,9 @@ fetch("./components/cta.html")
 // ======================================
 
 function setActiveMenu() {
-    const currentPath = window.location.pathname.replace(/\\/+$/, "") || "/index.html";
+    const currentPath = window.location.pathname.replace(/\/+$/, "") || "/index.html";
     document.querySelectorAll(".nav-menu a").forEach(link => {
-        const linkPath = new URL(link.getAttribute("href"), window.location.origin).pathname.replace(/\\/+$/, "") || "/index.html";
+        const linkPath = new URL(link.getAttribute("href"), window.location.origin).pathname.replace(/\/+$/, "") || "/index.html";
         const isBlog = currentPath.startsWith("/blog/");
         const isActive = isBlog ? linkPath === "/blog" || linkPath === "/blog/index.html" : linkPath === currentPath;
         link.classList.toggle("active", isActive);
