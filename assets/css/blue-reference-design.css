@@ -309,22 +309,6 @@ p,li,label,.hero-content>p,.about-hero p,.services-hero p,.booking-hero p{
  .floating-call{right:max(14px,env(safe-area-inset-right))!important;bottom:82px!important;width:50px!important;height:50px!important}
  .floating-whatsapp{right:max(14px,env(safe-area-inset-right))!important;bottom:18px!important;width:50px!important;height:50px!important}
 }
-/* Avoid missing icon-font glyphs in the two hero actions */
-.hero-btn-primary i{display:none!important}
-.hero-btn-primary:after{content:"→";font-family:Arial,sans-serif;font-size:17px;font-weight:700;line-height:1}
-.hero-btn-secondary i{font-size:0!important}
-.hero-btn-secondary i:before{content:"";font-size:0!important}
-.hero-btn-secondary:before{content:"☎";font-family:Arial,sans-serif;font-size:15px;line-height:1;color:currentColor}
-.header-book i{display:none!important}
-.header-book:after{content:"→";font-family:Arial,sans-serif;font-size:15px;margin-left:5px}
-
-/* Robust text/CSS icon fallbacks so controls never show missing-glyph squares */
-.header-phone i,.menu-btn i,.floating-call i,.floating-whatsapp i{display:none!important}
-.header-phone:before{content:"☎";font-family:Arial,sans-serif;margin-right:6px;color:#174bd6}
-.menu-btn:before{content:"☰";font-family:Arial,sans-serif;font-size:22px;line-height:1;color:#174bd6}
-.floating-call:before{content:"☎";font-family:Arial,sans-serif;font-size:22px;color:#fff}
-.floating-whatsapp:before{content:"WA";font-family:Arial,sans-serif;font-size:15px;font-weight:800;letter-spacing:-1px;color:#fff}
-
 /* Premium isometric Hyderabad service coverage map */
 .areas-map-section{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)!important;align-items:stretch!important;background:linear-gradient(145deg,#092f63,#0a4d8b 60%,#0d66a9)!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:24px!important;box-shadow:0 24px 65px rgba(10,54,105,.16)!important}
 .areas-map.hyderabad-3d-map{position:relative!important;min-height:500px!important;display:flex!important;align-items:center!important;justify-content:center!important;flex-direction:column!important;overflow:hidden!important;padding:25px 12px 20px!important;background:radial-gradient(ellipse at 50% 48%,rgba(93,183,247,.3),transparent 67%),linear-gradient(155deg,#0b4e91,#092e60)!important}
