@@ -25,16 +25,28 @@ fetch("./components/header.html")
         const menuBtn = document.querySelector(".menu-btn");
         const navbar = document.querySelector(".navbar");
 
-        if (menuBtn && navbar) {
-
+        if (menuBtn && navbar && !menuBtn.dataset.menuBound) {
+            menuBtn.dataset.menuBound = "true";
             menuBtn.addEventListener("click", () => {
-
-                navbar.classList.toggle("active");
-
-                menuBtn.classList.toggle("active");
-
+                const open = navbar.classList.toggle("active");
+                menuBtn.classList.toggle("active", open);
+                menuBtn.setAttribute("aria-expanded", String(open));
+                menuBtn.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
             });
-
+            navbar.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+                navbar.classList.remove("active");
+                menuBtn.classList.remove("active");
+                menuBtn.setAttribute("aria-expanded", "false");
+                menuBtn.setAttribute("aria-label", "Open navigation");
+            }));
+            document.addEventListener("click", event => {
+                if (!event.target.closest("#site-header")) {
+                    navbar.classList.remove("active");
+                    menuBtn.classList.remove("active");
+                    menuBtn.setAttribute("aria-expanded", "false");
+                    menuBtn.setAttribute("aria-label", "Open navigation");
+                }
+            });
         }
 
 
@@ -73,11 +85,11 @@ fetch("./components/header.html")
 
                 if (window.scrollY > 50) {
 
-                    header.classList.add("sticky");
+                    header.classList.add("sticky", "is-scrolled");
 
                 } else {
 
-                    header.classList.remove("sticky");
+                    header.classList.remove("sticky", "is-scrolled");
 
                 }
 
