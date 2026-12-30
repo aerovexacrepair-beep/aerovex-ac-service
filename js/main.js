@@ -188,8 +188,7 @@ function setActiveMenu() {
     const currentPath = window.location.pathname.replace(/\/+$/, "") || "/index.html";
     document.querySelectorAll(".nav-menu a").forEach(link => {
         const linkPath = new URL(link.getAttribute("href"), window.location.origin).pathname.replace(/\/+$/, "") || "/index.html";
-        const isBlog = currentPath.startsWith("/blog/");
-        const isActive = isBlog ? linkPath === "/blog" || linkPath === "/blog/index.html" : linkPath === currentPath;
+        const isActive = linkPath === currentPath;
         link.classList.toggle("active", isActive);
         if (isActive) link.setAttribute("aria-current", "page");
         else link.removeAttribute("aria-current");
