@@ -346,3 +346,7 @@ p,li,label,.hero-content>p,.about-hero p,.services-hero p,.booking-hero p{
 .areas-bottom .areas-btn{background:#1769c3!important;color:#fff!important;border-radius:6px!important}
 @media(max-width:900px){.areas-map-section{grid-template-columns:1fr!important}.areas-map.hyderabad-3d-map{min-height:390px!important}.hyderabad-map-art{max-height:340px}.areas-content{padding:32px 26px!important}}
 @media(max-width:520px){.areas-map.hyderabad-3d-map{min-height:330px!important;padding:17px 5px!important}.map-3d-kicker{margin-left:12px;font-size:8px}.hyderabad-map-art{width:108%;max-width:none;max-height:285px}.map-3d-caption{font-size:9px;margin-top:-4px;padding:8px 11px}.areas-content{padding:26px 18px!important}}
+
+/* Remove decorative white/blue circular overlays from the Home hero */
+.hero-bg-circle,.hero-bg-circle-1,.hero-bg-circle-2,.hero-image-glow,.hero-visual .hero-glow,.hero-visual .glow,.hero-visual:before,.hero-visual:after{display:none!important;content:none!important;background:none!important;box-shadow:none!important}
+.hero{background:linear-gradient(180deg,#9bc9ee 0%,#78b9ee 55%,#9bc9ee 100%)!important}
