@@ -173,115 +173,16 @@ fetch("./components/cta.html")
 // ======================================
 
 function setActiveMenu() {
-
-    const page =
-        window.location.pathname
-            .split("/")
-            .pop() || "index.html";
-
-
-    // Remove active class
-
-    document
-        .querySelectorAll(".nav-menu a")
-        .forEach(link => {
-
-            link.classList.remove("active");
-
-        });
-
-
-    // Home
-
-    if (
-        page === "" ||
-        page === "index.html"
-    ) {
-
-        document
-            .querySelector(
-                '.nav-menu a[href="index.html"]'
-            )
-            ?.classList.add("active");
-
-        return;
-
-    }
-
-
-    // About
-
-    if (page === "about.html") {
-
-        document
-            .querySelector(
-                '.nav-menu a[href="about.html"]'
-            )
-            ?.classList.add("active");
-
-        return;
-
-    }
-
-
-    // Services
-
-    const servicePages = [
-
-        "services.html",
-        "installation.html",
-        "repair.html",
-        "maintenance.html"
-
-    ];
-
-    if (servicePages.includes(page)) {
-
-        document
-            .querySelector(
-                ".has-dropdown > a"
-            )
-            ?.classList.add("active");
-
-        return;
-
-    }
-
-
-    // Book Service
-
-    if (page === "book-service.html") {
-
-        document
-            .querySelector(
-                '.nav-menu a[href="book-service.html"]'
-            )
-            ?.classList.add("active");
-
-        return;
-
-    }
-
-
-    // Blog
-
-    if (
-        page.includes("blog") ||
-        window.location.pathname.includes("/blog/")
-    ) {
-
-        document
-            .querySelector(
-                '.nav-menu a[href="/blog/"]'
-            )
-            ?.classList.add("active");
-
-    }
-
+    const currentPath = window.location.pathname.replace(/\\/+$/, "") || "/index.html";
+    document.querySelectorAll(".nav-menu a").forEach(link => {
+        const linkPath = new URL(link.getAttribute("href"), window.location.origin).pathname.replace(/\\/+$/, "") || "/index.html";
+        const isBlog = currentPath.startsWith("/blog/");
+        const isActive = isBlog ? linkPath === "/blog" || linkPath === "/blog/index.html" : linkPath === currentPath;
+        link.classList.toggle("active", isActive);
+        if (isActive) link.setAttribute("aria-current", "page");
+        else link.removeAttribute("aria-current");
+    });
 }
-
-
-
 // ======================================
 // HOME PAGE
 // HERO
