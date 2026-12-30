@@ -676,54 +676,47 @@
 
                     <div class="areas-map hyderabad-3d-map" role="img" aria-label="Illustrated three-dimensional Hyderabad service area map highlighting Kukatpally, Miyapur, Bachupally, Kondapur, Gachibowli, Madhapur, Hitech City, Manikonda, Attapur, Mehdipatnam, Financial District, Jubilee Hills, Banjara Hills, Nanakramguda and Sun City">
   <div class="map-3d-kicker">AEROVEX COVERAGE MAP</div>
-  <svg class="hyderabad-map-art" viewBox="0 0 620 500" aria-hidden="true">
-    <defs>
-      <linearGradient id="mapTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff3ff"/><stop offset=".55" stop-color="#a8d9fb"/><stop offset="1" stop-color="#6bb7ee"/></linearGradient>
-      <linearGradient id="mapSide" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1767b8"/><stop offset="1" stop-color="#0a3979"/></linearGradient>
-      <linearGradient id="mapRoad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d7ecfa"/></linearGradient>
-      <filter id="mapShadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
-    </defs>
-    <ellipse cx="315" cy="414" rx="245" ry="42" fill="#174b83" opacity=".22" filter="url(#mapShadow)"/>
-    <path d="M70 156 L355 54 L558 166 L270 284 Z" fill="#0a3979" opacity=".9" transform="translate(0 24)"/>
-    <path d="M70 156 L355 54 L558 166 L270 284 Z" fill="url(#mapSide)" stroke="#0c4d91" stroke-width="2" transform="translate(0 12)"/>
-    <path d="M70 156 L355 54 L558 166 L270 284 Z" fill="url(#mapTop)" stroke="#e7f7ff" stroke-width="3"/>
-    <g opacity=".48" fill="none" stroke="#fff" stroke-width="2">
-      <path d="M105 154L383 255M151 126L430 227M198 110L477 211M250 88L525 189"/>
-      <path d="M139 132L339 246M205 108L405 222M272 83L472 197M337 62L537 176"/>
-    </g>
-    <g fill="none" stroke="url(#mapRoad)" stroke-width="8" stroke-linecap="round" opacity=".95">
-      <path d="M103 166L353 78L521 166"/>
-      <path d="M153 202L398 112L486 162"/>
-      <path d="M194 118L280 221L446 161"/>
-      <path d="M265 91L350 193L490 145"/>
-      <path d="M126 172L278 232L444 170"/>
-    </g>
-    <g fill="none" stroke="#3c8acb" stroke-width="2" stroke-dasharray="5 7" opacity=".8">
-      <path d="M101 145L350 60L542 166L270 274Z"/>
-      <path d="M180 155L355 93L480 164L277 245Z"/>
-    </g>
-    <g fill="#0b5fba" stroke="#fff" stroke-width="3">
-      <circle cx="117" cy="154" r="7"/><circle cx="164" cy="132" r="7"/><circle cx="205" cy="120" r="7"/>
-      <circle cx="250" cy="105" r="7"/><circle cx="290" cy="96" r="7"/><circle cx="330" cy="111" r="7"/>
-      <circle cx="375" cy="127" r="7"/><circle cx="417" cy="143" r="7"/><circle cx="458" cy="162" r="7"/>
-      <circle cx="290" cy="151" r="7"/><circle cx="340" cy="169" r="7"/><circle cx="387" cy="185" r="7"/>
-      <circle cx="242" cy="176" r="7"/><circle cx="198" cy="190" r="7"/><circle cx="315" cy="208" r="7"/>
-    </g>
-    <g fill="#123e6c" font-family="Arial,sans-serif" font-size="12" font-weight="700">
-      <text x="80" y="135">Miyapur</text><text x="140" y="105">Kukatpally</text><text x="185" y="91">Bachupally</text>
-      <text x="250" y="75">Kondapur</text><text x="300" y="65">HITEC City</text><text x="350" y="91">Madhapur</text>
-      <text x="397" y="112">Jubilee Hills</text><text x="455" y="144">Banjara Hills</text>
-      <text x="252" y="143">Gachibowli</text><text x="326" y="151">Financial District</text>
-      <text x="365" y="211">Nanakramguda</text><text x="288" y="235">Manikonda</text>
-      <text x="178" y="215">Attapur</text><text x="100" y="184">Mehdipatnam</text><text x="300" y="190">Sun City</text>
-    </g>
-    <g transform="translate(302 260)">
-      <path d="M0 0C-18-25-27-35-27-51a27 27 0 1 1 54 0C27-35 18-25 0 0Z" fill="#0757b7" stroke="#fff" stroke-width="3"/>
-      <circle cy="-51" r="9" fill="#fff"/>
-    </g>
-    <text x="302" y="292" text-anchor="middle" fill="#0b3970" font-family="Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="3">HYDERABAD</text>
-    <text x="302" y="315" text-anchor="middle" fill="#315e86" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">15 SERVICE LOCATIONS</text>
-  </svg>
+  <svg class="hyderabad-map-art" viewBox="0 0 620 500" role="img" aria-label="Hyderabad service area map with 15 highlighted localities">
+<defs>
+ <linearGradient id="hydLand" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dff5ff"/><stop offset=".55" stop-color="#9bd5fa"/><stop offset="1" stop-color="#63b6ed"/></linearGradient>
+ <linearGradient id="hydDepth" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1d83cb"/><stop offset="1" stop-color="#063b79"/></linearGradient>
+ <filter id="hydShadow" x="-25%" y="-25%" width="150%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+ <pattern id="hydBlocks" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 14H28M14 0V28" stroke="#fff" stroke-opacity=".22" stroke-width="1"/></pattern>
+</defs>
+<ellipse cx="310" cy="425" rx="235" ry="30" fill="#002f66" opacity=".24" filter="url(#hydShadow)"/>
+<!-- irregular city footprint with visible 3D depth -->
+<path d="M92 180L126 145 178 132 207 99 259 108 292 78 344 94 378 73 422 101 472 95 496 129 542 148 530 193 558 229 534 264 543 305 502 329 485 370 438 385 404 419 358 407 322 441 278 419 238 433 206 397 158 391 142 354 101 337 111 296 78 267 96 231Z" fill="url(#hydDepth)" transform="translate(0 18)"/>
+<path d="M92 180L126 145 178 132 207 99 259 108 292 78 344 94 378 73 422 101 472 95 496 129 542 148 530 193 558 229 534 264 543 305 502 329 485 370 438 385 404 419 358 407 322 441 278 419 238 433 206 397 158 391 142 354 101 337 111 296 78 267 96 231Z" fill="url(#hydLand)" stroke="#e8faff" stroke-width="4"/>
+<path d="M92 180L126 145 178 132 207 99 259 108 292 78 344 94 378 73 422 101 472 95 496 129 542 148 530 193 558 229 534 264 543 305 502 329 485 370 438 385 404 419 358 407 322 441 278 419 238 433 206 397 158 391 142 354 101 337 111 296 78 267 96 231Z" fill="url(#hydBlocks)" opacity=".85"/>
+<!-- arterial roads -->
+<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9">
+ <path d="M112 276C194 248 245 231 311 222S432 191 520 170"/>
+ <path d="M173 144C210 196 249 246 283 413"/>
+ <path d="M290 91C300 157 324 229 392 397"/>
+ <path d="M470 110C423 165 380 214 337 280S256 365 207 392"/>
+ <path d="M105 327C199 311 276 314 352 286S463 251 539 244"/>
+</g>
+<g fill="none" stroke="#4e9bd0" stroke-width="2" stroke-dasharray="5 7" opacity=".9">
+ <path d="M110 276C194 248 245 231 311 222S432 191 520 170"/>
+ <path d="M173 144C210 196 249 246 283 413"/>
+ <path d="M290 91C300 157 324 229 392 397"/>
+</g>
+<!-- waterway -->
+<path d="M105 220C174 202 194 258 258 244S365 171 429 195 488 233 544 209" fill="none" stroke="#48b9e8" stroke-width="11" opacity=".65"/>
+<path d="M105 220C174 202 194 258 258 244S365 171 429 195 488 233 544 209" fill="none" stroke="#dff8ff" stroke-width="2" stroke-dasharray="6 6"/>
+<!-- locality markers -->
+<g fill="#075db8" stroke="#fff" stroke-width="3">
+ <circle cx="153" cy="170" r="7"/><circle cx="188" cy="135" r="7"/><circle cx="241" cy="119" r="7"/><circle cx="294" cy="148" r="7"/><circle cx="213" cy="216" r="7"/><circle cx="276" cy="202" r="7"/><circle cx="331" cy="180" r="7"/><circle cx="356" cy="242" r="7"/><circle cx="271" cy="281" r="7"/><circle cx="195" cy="310" r="7"/><circle cx="342" cy="319" r="7"/><circle cx="414" cy="283" r="7"/><circle cx="463" cy="225" r="7"/><circle cx="438" cy="145" r="7"/><circle cx="295" cy="370" r="7"/>
+</g>
+<g fill="#123e6c" font-family="Arial,sans-serif" font-size="11" font-weight="700">
+ <text x="104" y="159">Miyapur</text><text x="161" y="119">Bachupally</text><text x="214" y="102">Kukatpally</text><text x="300" y="137">Kondapur</text>
+ <text x="153" y="231">Gachibowli</text><text x="240" y="190">Madhapur</text><text x="335" y="165">HITEC City</text><text x="361" y="258">Jubilee Hills</text>
+ <text x="216" y="299">Manikonda</text><text x="144" y="330">Attapur</text><text x="307" y="341">Nanakramguda</text><text x="423" y="302">Financial District</text>
+ <text x="470" y="214">Banjara Hills</text><text x="450" y="132">Mehdipatnam</text><text x="264" y="392">Sun City</text>
+</g>
+<g transform="translate(308 247)"><path d="M0 0C-15-21-23-31-23-45a23 23 0 1 1 46 0C23-31 15-21 0 0Z" fill="#0757b7" stroke="#fff" stroke-width="3"/><circle cy="-45" r="8" fill="#fff"/></g>
+<text x="310" y="468" text-anchor="middle" fill="#0b3970" font-family="Arial,sans-serif" font-size="18" font-weight="900" letter-spacing="3">HYDERABAD</text>
+</svg>
   <div class="map-3d-caption"><span class="map-live-dot"></span> Serving homes & businesses across Hyderabad</div>
 </div>
 
