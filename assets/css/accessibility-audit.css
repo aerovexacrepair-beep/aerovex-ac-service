@@ -1,0 +1,44 @@
+/* AEROVEX site-wide readability and icon consistency audit */
+:root{--aero-text:#26384d;--aero-muted:#53677d;--aero-blue:#075fba}
+html{scroll-behavior:smooth}
+body{color:var(--aero-text)}
+p,li,dd,dt,blockquote,.service-short,.service-more p,.process-item p,.about-who-content>p,.about-info-card p,.about-service-content p,.promise-content p,.booking-info>p,.booking-contact-card span,.trust-heading p,.areas-content-top p,.footer-reference-brand p{color:var(--aero-muted)}
+h1,h2,h3,h4,h5,h6{color:#102b4d}
+a{ text-underline-offset:3px }
+input,select,textarea{color:#24384f}
+input::placeholder,textarea::placeholder{color:#66798d!important;opacity:1}
+label{color:#203750}
+small,.eyebrow,.section-eyebrow{color:#4a6078}
+.about-breadcrumb,.services-breadcrumb,.booking-breadcrumb{display:none!important}
+.why-motion-kicker{display:none!important}
+/* The icon script replaces Font Awesome <i> elements with one inline SVG.
+   Remove legacy pseudo-element fallbacks so each control displays one icon only. */
+.hero-btn-primary:after,.hero-btn-secondary:before,.header-book:after,
+.header-phone:before,.menu-btn:before,.floating-call:before,.floating-whatsapp:before,
+.floating-call:after,.floating-whatsapp:after{content:none!important;display:none!important}
+.aero-inline-icon{display:inline-block!important;width:1em!important;height:1em!important;vertical-align:-.125em!important;flex:0 0 auto!important;fill:none!important;stroke:currentColor!important;stroke-width:1.8!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+#site-header .header-call .aero-inline-icon{width:14px!important;height:14px!important}
+#site-header .header-book .aero-inline-icon{width:14px!important;height:14px!important}
+#site-header .menu-btn .aero-inline-icon{width:19px!important;height:19px!important}
+.floating-call,.floating-whatsapp{position:fixed!important;right:max(18px,env(safe-area-inset-right))!important;z-index:9998!important;display:flex!important;align-items:center!important;justify-content:center!important;width:52px!important;height:52px!important;border:0!important;border-radius:50%!important;color:#fff!important;text-decoration:none!important;box-shadow:0 7px 20px rgba(7,35,65,.22)!important}
+.floating-call{bottom:88px!important;background:#075fba!important}
+.floating-whatsapp{bottom:22px!important;background:#159b55!important}
+.floating-call .aero-inline-icon,.floating-whatsapp .aero-inline-icon{width:23px!important;height:23px!important}
+.floating-call:hover,.floating-whatsapp:hover{transform:translateY(-3px)!important}
+.footer-reference a{color:#e5f1ff}
+.footer-reference a:hover{color:#fff}
+.footer-reference-brand p{color:#d5e3f3!important}
+.footer-reference-bottom{color:#d5e3f3!important}
+.footer-reference-column h3{color:#fff!important}
+.footer-reference-column a{color:#e0ecf8!important}
+.footer-reference-column a:hover{color:#fff!important}
+.cta-reference-copy p{color:#eaf4ff!important}
+.cta-reference-eyebrow{color:#d7eaff!important}
+.form-group input,.form-group select,.form-group textarea{color:#203750!important}
+.form-group input::placeholder,.form-group textarea::placeholder{color:#687d92!important}
+.form-group label{color:#1c3551!important}
+@media(max-width:600px){
+ .floating-call{right:max(14px,env(safe-area-inset-right))!important;bottom:82px!important;width:48px!important;height:48px!important}
+ .floating-whatsapp{right:max(14px,env(safe-area-inset-right))!important;bottom:18px!important;width:48px!important;height:48px!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.floating-call,.floating-whatsapp{transition:none!important}}
